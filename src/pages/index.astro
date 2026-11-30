@@ -1,0 +1,296 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+/**
+ * Homepage prototype — Portfolio 2027
+ * Copy sourced from joshgrieve.webflow.io + Latch case.
+ * Placeholders for email, portrait, final assets, deadline — never invented.
+ *
+ * Chapter order (provisional): Latch → Dolly → KBB
+ * Netgear fallback if Latch is not portfolio-safe (Josh confirm).
+ */
+
+const chapters = [
+  {
+    id: "latch",
+    index: "01",
+    question: "What if the hardware’s best sounds lived beyond sixteen slots?",
+    project: "Latch — Microcosm Editor",
+    context: "Founder · Designer · Developer · Soft launch",
+    tension:
+      "The Hologram Microcosm is deeply expressive — and held back by its hardware UI. No screen, only 16 preset slots, no save confirmation. Musicians were losing sounds and hitting a creative ceiling.",
+    learned:
+      "Structured AI product discovery across Microcosm communities clarified the real job: not better hardware first — a companion that lives in the browser.",
+    decision:
+      "Build a browser editor and unlimited preset library that mirrors the physical controls so the mental model transfers immediately.",
+    system:
+      "Library useful without a hardware connection; editor grounded in Figma from discovery pain points; WebMIDI sync via AI-assisted development (Claude Code + Cursor).",
+    result:
+      "LATCH is in soft launch — free in the browser, no account required: full preset editor, unlimited tagged library, version history with one-click restore, and one-click sync. Beta (cloud sync / multi-device) shipping soon.",
+    next: "What I’d do next: [placeholder — pending Josh notes / final case assets].",
+    visualLabel: "Final Latch product screen — asset placeholder",
+    visualSrc: null as string | null,
+    provisional: true,
+  },
+  {
+    id: "dolly",
+    index: "02",
+    question: "How do you unify a growing product ecosystem without sanding off its edges?",
+    project: "“Dolly” Design System",
+    context: "Meta · Design system · UX / UI",
+    tension:
+      "Product experiences across a growing ecosystem needed a shared foundation — consistency without becoming generic.",
+    learned:
+      "Systems work when they carry craft into scale: tokens, patterns, and judgment that teams can actually ship.",
+    decision:
+      "Build the design foundation that unified product experiences across Meta’s growing ecosystem.",
+    system:
+      "A scalable design system oriented to platforms and product teams — structure that stays human at the edges.",
+    result:
+      "A shared foundation for unified product experiences. [Metrics placeholder — do not invent; await Josh / final assets.]",
+    next: "What I’d do next: [placeholder — pending case export].",
+    visualLabel: "Dolly / Meta product screen",
+    visualSrc:
+      "https://cdn.prod.website-files.com/64040c92f813ce8177ef797e/69853ed7a3ffdc97f40a1493_MDC%20Quest%20PDP%20Hero.jpg",
+    provisional: false,
+  },
+  {
+    id: "kbb",
+    index: "03",
+    question: "Can complex pricing data become real-time confidence at the negotiating table?",
+    project: "Kelley Blue Book Deal Advisor",
+    context: "KBB · Interaction · Visual · Product strategy",
+    tension:
+      "Car buyers face dense pricing signals when they need clarity most — in the deal.",
+    learned:
+      "Confidence comes from making the complicated legible at the moment of decision.",
+    decision:
+      "Turn complex pricing data into clearer vehicle pricing insights for negotiation.",
+    system:
+      "Deal Advisor surfaces insight as a usable product layer — clarity over noise.",
+    result:
+      "A product path toward real-time confidence for car buyers. [Metrics placeholder — await Josh / final assets.]",
+    next: "What I’d do next: [placeholder — pending case export].",
+    visualLabel: "KBB Deal Advisor product screen",
+    visualSrc:
+      "https://cdn.prod.website-files.com/64040c92f813ce8177ef797e/699a299646e1613237b9d9c9_Insitu%20Deal%20Advisor%20Close%20up%20top.jpg",
+    provisional: false,
+  },
+];
+
+const interludes = [
+  "Hardware brilliance without a software companion is a ceiling — discovery should name the ceiling before design decorates it.",
+  "A system earns trust when teams can ship with it — and users never feel the seams.",
+];
+---
+
+<BaseLayout>
+  <header class="site-header">
+    <a class="brand-mark" href="#top">Josh<br />Grieve</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#belief">Belief</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO: mess resolves -->
+    <section class="hero" id="top" aria-label="Introduction">
+      <p class="meta-corner meta-corner--tr">
+        Product design<br />
+        Orange County, CA<br />
+        Deadline: [placeholder]<br />
+        Portfolio 2027
+      </p>
+
+      <div class="hero-photo">
+        <!-- Real portrait placeholder — do not invent -->
+        <div class="placeholder" role="img" aria-label="Portrait placeholder">
+          [Portrait placeholder — final photo pending]
+        </div>
+      </div>
+
+      <div class="hero-field">
+        <p class="hero-eyebrow">Celebrating craft under pressure · Happy accidents, built with intention</p>
+
+        <div class="hero-title-wrap">
+          <h1 class="display hero-title xerox" aria-label="Josh Grieve">
+            <span class="title-clip"><span class="xerox-line">Josh</span></span>
+            <span class="title-clip"><span class="xerox-line">Grieve</span></span>
+          </h1>
+          <!-- Single acid-lime hand mark — only loud color -->
+          <span class="lime-mark hero-scrawl" aria-hidden="true">intention</span>
+        </div>
+
+        <p class="hero-sub">
+          From curiosity to a <span class="lime-underline">clearer product</span>.
+          I’m Josh Grieve, a product designer helping teams turn uncertainty into
+          useful, considered experiences.
+        </p>
+
+        <div class="hero-actions">
+          <a class="cta" href="#work">Explore selected work <span aria-hidden="true">→</span></a>
+        </div>
+
+        <p class="monogram" aria-hidden="true">JG</p>
+        <p class="meta-corner meta-corner--bl">Private preview · Not for public deploy</p>
+      </div>
+    </section>
+
+    <!-- BELIEF -->
+    <section class="section belief" id="belief">
+      <p class="kicker reveal">Positioning</p>
+      <h2 class="belief-statement reveal">
+        Josh Grieve is a product designer who turns curiosity into useful things.
+      </h2>
+      <p class="belief-copy reveal">
+        Applied AI product designer based in Orange County, California — fourteen years
+        of craft across consumer and enterprise. The tools changed how fast I move.
+        The thinking behind the work hasn’t.
+      </p>
+    </section>
+
+    <!-- WORK CHAPTERS -->
+    <div id="work">
+      {
+        chapters.map((ch, i) => (
+          <>
+            <section class="section chapter" id={ch.id} aria-labelledby={`${ch.id}-q`}>
+              <div class="chapter-grid">
+                <div>
+                  <p class="chapter-index reveal">
+                    Chapter {ch.index}
+                    {ch.provisional ? " · Provisional — Latch portfolio-safe pending Josh confirm" : ""}
+                  </p>
+                  <h2 class="chapter-question xerox reveal" id={`${ch.id}-q`}>
+                    {ch.question}
+                  </h2>
+                  <p class="chapter-meta reveal">
+                    {ch.project}
+                    <br />
+                    {ch.context}
+                  </p>
+                </div>
+
+                <div class="chapter-visual reveal">
+                  {ch.visualSrc ? (
+                    <img src={ch.visualSrc} alt={ch.visualLabel} loading="lazy" />
+                  ) : (
+                    <div class="placeholder">{ch.visualLabel}</div>
+                  )}
+                </div>
+              </div>
+
+              <div class="chapter-body reveal">
+                <p>
+                  <strong style="color:var(--bone)">Tension.</strong> {ch.tension}
+                </p>
+                <p>
+                  <strong style="color:var(--bone)">What I learned.</strong> {ch.learned}
+                </p>
+                <div class="decision">
+                  <strong>The decision</strong>
+                  {ch.decision}
+                </div>
+                <p>
+                  <strong style="color:var(--bone)">The system.</strong> {ch.system}
+                </p>
+                <p>
+                  <strong style="color:var(--bone)">The result.</strong> {ch.result}
+                </p>
+                <p>
+                  <strong style="color:var(--bone)">What I’d do next.</strong> {ch.next}
+                </p>
+                {ch.id === "latch" && (
+                  <p style="margin-top:1.5rem">
+                    <a class="inline" href="https://joshgrieve.webflow.io/project/latch-microcosm-editor">
+                      Source case on current site →
+                    </a>
+                  </p>
+                )}
+              </div>
+            </section>
+
+            {i < interludes.length && (
+              <aside class="section interlude" aria-label="What I noticed">
+                <h2 class="reveal">What I noticed</h2>
+                <p class="reveal">{interludes[i]}</p>
+              </aside>
+            )}
+          </>
+        ))
+      }
+    </div>
+
+    <aside class="section interlude" aria-label="Fallback note">
+      <h2 class="reveal">Index note</h2>
+      <p class="reveal">
+        Netgear Total Network Solution (PR60X Pro router launch) stays in the broader work
+        index — or becomes chapter three if Latch cannot be shown. Final chapter lock pending Josh.
+      </p>
+    </aside>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div>
+        <p class="kicker reveal">About</p>
+        <h2 class="display about-title xerox reveal">About</h2>
+        <div class="portrait-slot reveal" style="margin-top:2rem">
+          <div class="placeholder" style="height:100%; min-height:280px">
+            [Portrait placeholder — final photo pending]
+          </div>
+        </div>
+      </div>
+      <div class="about-copy reveal">
+        <p>
+          Hi, I’m Josh — an applied AI product designer based in Orange County, California,
+          with 14 years of craft behind the work. I bring structure and clarity to complicated
+          systems, across consumer and enterprise products that need to be both powerful and
+          easy to understand.
+        </p>
+        <p>
+          I’ve collaborated with teams at companies like Meta, Netgear, and Kelley Blue Book,
+          translating complex requirements into cohesive products that teams can build and users
+          can trust. These days I design with AI in the loop, using tools like Claude Code,
+          Cursor, and Figma to take an idea from a rough concept to a working product faster
+          than traditional cycles allow.
+        </p>
+        <p>
+          At the core: taking something complicated and making it feel human. Outside of design,
+          I’m usually experimenting with guitar pedals or spending time with my wife and kids.
+        </p>
+        <div class="about-links">
+          <a href="#contact">Contact</a>
+          <span class="placeholder-inline" style="font-family:var(--font-meta);font-size:0.68rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted);border-bottom:1px dashed var(--muted);padding-bottom:0.2rem">
+            [Résumé link placeholder]
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <p class="kicker reveal">Contact</p>
+      <h2 class="display contact-title xerox reveal">Bring me the complicated part.</h2>
+      <p class="contact-line reveal">
+        Studios and teams with messy systems, unclear products, or high-stakes clarity problems —
+        that’s the work.
+      </p>
+      <p class="contact-email reveal">
+        Email
+        <span class="placeholder-inline">[email placeholder]</span>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Josh Grieve · Portfolio 2027</span>
+    <span>Private prototype · Deadline [placeholder]</span>
+  </footer>
+
+  <script>
+    import "../scripts/motion.ts";
+  </script>
+</BaseLayout>
