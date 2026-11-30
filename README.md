@@ -1,20 +1,27 @@
-# Josh Grieve Portfolio Reinterpretation Prototype
+# Josh Grieve — Portfolio 2027
 
-A local prototype translating the supplied GPT Image 2.0 collage/editorial mockups into a practical web UI direction using Josh's current Webflow content.
-
-## Files
-
-- `index.html` — single-file browser prototype with embedded CSS/JS and GSAP/ScrollTrigger from CDN.
-- `IMPLEMENTATION_PLAN.md` — production handoff plan, animation architecture, build phases, and practical notes.
+Private Astro homepage prototype. Direction: **Happy Accidents, Built With Intention.**  
+Visual north star: Furnace Fest 2025 Norma Jean poster energy (editorial translation, not literal collage).
 
 ## Run locally
 
 ```bash
-cd /root/josh-portfolio-gpt2-reinterpretation
-python3 -m http.server 8787
-# open http://127.0.0.1:8787/index.html
+npm install
+npm run dev
 ```
 
-## Notes
+Build: `npm run build` → `dist/`
 
-This is intentionally a high-fidelity direction prototype, not a production implementation. It preserves the editorial/collage energy while using real semantic sections and live content from `joshgrieve.webflow.io`.
+## Constraints
+
+- **Private only** — do not deploy publicly
+- Do not edit https://joshgrieve.webflow.io/
+- Placeholders for email, portrait, final case assets, deadline — never invent metrics or contact details
+
+## Stack
+
+Astro · semantic HTML/CSS · GSAP + ScrollTrigger · native scroll (no Lenis unless proven helpful)
+
+## Plan
+
+See project store: `docs/project-plan.md`
